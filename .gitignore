@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+logs/
+excluded/
+.DS_Store
+.vscode/
+*.swp
+*.swo
+~*
+benchmark-results.txt
